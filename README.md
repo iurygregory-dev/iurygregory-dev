@@ -2,166 +2,156 @@
 
 # Iury Gregory
 
-### Engenheiro de Software · Backend · Sistemas Distribuídos · Cloud
+**Engenheiro de software · Backend, sistemas distribuídos e cloud**
 
-APIs, serviços e integrações com atenção a **confiabilidade, operação e evolução dos sistemas**.
-
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-iurygregory.com.br-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.iurygregory.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iury%20Gregory-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iury-gregory-com-br)
-[![WakaTime](https://wakatime.com/badge/user/3553c5ac-7555-45b7-846e-1a984e01f36b.svg?style=for-the-badge)](https://wakatime.com/@iurygregory)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0969DA?style=flat-square)](https://www.iurygregory.com.br)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/iury-gregory-com-br)
+[![WakaTime](https://wakatime.com/badge/user/3553c5ac-7555-45b7-846e-1a984e01f36b.svg?style=flat-square)](https://wakatime.com/@iurygregory)
 
 </div>
 
-## Sobre mim
-
-Sou engenheiro de software com foco em **backend e aplicações server-side**. Trabalho com APIs, microserviços, sistemas distribuídos, mensageria e cloud, considerando desde a modelagem dos domínios e a persistência até segurança, testes, observabilidade e operação em produção.
-
-Frontend é uma **competência complementar**: consigo construir interfaces e integrá-las aos serviços que desenvolvo. Essa experiência me ajuda a compreender os consumidores das APIs e os fluxos do produto.
-
-Minha trajetória profissional está no LinkedIn e no portfólio, pelos links no topo. Aqui reúno tecnologias e práticas de projetos e estudos, sem expor detalhes de repositórios privados.
-
-## Backend, dados e plataforma
-
-### Linguagens e APIs
+Desenvolvo APIs com **Kotlin, Java e Spring Boot**. Também cuido da operação de microsserviços na **AWS** com **Kubernetes**. Gosto de investigar falhas que, para quem está do outro lado da tela, parecem só uma demora na resposta.
 
 <p>
-  <a href="https://kotlinlang.org/" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" /></a>
-  <a href="https://www.java.com/" title="Java"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /></a>
-  <a href="https://spring.io/" title="Spring"><img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring" /></a>
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /></a>
-  <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" /></a>
-  <a href="https://nestjs.com/" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" /></a>
-  <a href="https://graphql.org/" title="GraphQL"><img src="https://skillicons.dev/icons?i=graphql" width="48" height="48" alt="GraphQL" /></a>
+  <a href="https://kotlinlang.org/" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" width="40" height="40" alt="Kotlin" /></a>
+  <a href="https://www.java.com/" title="Java"><img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java" /></a>
+  <a href="https://spring.io/" title="Spring"><img src="https://skillicons.dev/icons?i=spring" width="40" height="40" alt="Spring" /></a>
+  <a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws" width="40" height="40" alt="AWS" /></a>
+  <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" width="40" height="40" alt="Kubernetes" /></a>
 </p>
 
-**Kotlin · Java · Spring / Spring Boot · TypeScript · Node.js · NestJS · GraphQL**
+## Um café, duas requisições
 
-Também utilizo Fastify e Express no ecossistema Node.js, além de REST e OpenAPI para definição e documentação de APIs.
+Imagine que você pediu um expresso pelo celular. O barista já começou a preparar o café, mas a conexão caiu antes de a confirmação chegar à sua tela.
 
-### Dados e persistência
+**Como a API distingue “Tentar de novo” de “Pedir outro igual”?**
 
-<p>
-  <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" /></a>
-  <a href="https://redis.io/" title="Redis"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" /></a>
-  <a href="https://www.prisma.io/" title="Prisma"><img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" /></a>
-  <a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" /></a>
-  <a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" /></a>
-</p>
+Os itens e o preço são idênticos. Eu faria o aplicativo gerar uma **chave de idempotência** por pedido. Digamos que a chave do primeiro pedido seja `abc`.
 
-**PostgreSQL · Redis · Prisma · MySQL · MongoDB**
-
-Modelagem de dados, SQL, NoSQL, cache e abstração de persistência conforme as necessidades da aplicação.
-
-### Mensageria e integrações
-
-<p>
-  <a href="https://kafka.apache.org/" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" width="48" height="48" alt="Apache Kafka" /></a>
-  <a href="https://www.rabbitmq.com/" title="RabbitMQ"><img src="https://skillicons.dev/icons?i=rabbitmq" width="48" height="48" alt="RabbitMQ" /></a>
-</p>
-
-**Apache Kafka · RabbitMQ · AWS SQS · AWS SNS**
-
-Comunicação síncrona e assíncrona entre serviços, arquitetura orientada a eventos e estudo de padrões como Transactional Outbox. Para comunicação em tempo real, WebSockets e Socket.IO.
-
-### Cloud e entrega
-
-<p>
-  <a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /></a>
-  <a href="https://cloud.google.com/" title="Google Cloud"><img src="https://skillicons.dev/icons?i=gcp" width="48" height="48" alt="Google Cloud" /></a>
-  <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" width="48" height="48" alt="Kubernetes" /></a>
-  <a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" /></a>
-  <a href="https://www.kernel.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" /></a>
-  <a href="https://www.jenkins.io/" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins" width="48" height="48" alt="Jenkins" /></a>
-  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions" /></a>
-</p>
-
-**AWS · Google Cloud · Kubernetes · Docker · Linux · Jenkins · GitHub Actions**
-
-Aplicações containerizadas, orquestração e automação de entrega. O repertório de CI/CD também inclui CircleCI e AWS CodePipeline.
-
-### Observabilidade e qualidade
-
-**Datadog · Grafana · Elastic Observability · OpenTelemetry**
-
-Logs, métricas, traces e health checks para acompanhar o comportamento das aplicações e investigar falhas.
-
-<p>
-  <a href="https://jestjs.io/" title="Jest"><img src="https://skillicons.dev/icons?i=jest" width="48" height="48" alt="Jest" /></a>
-  <a href="https://vitest.dev/" title="Vitest"><img src="https://skillicons.dev/icons?i=vitest" width="48" height="48" alt="Vitest" /></a>
-  <a href="https://playwright.dev/" title="Playwright"><img src="https://raw.githubusercontent.com/microsoft/playwright/main/packages/web/src/assets/playwright-logo.svg" width="48" height="48" alt="Playwright" /></a>
-</p>
-
-**JUnit · Jest · Vitest · Playwright · Testing Library**
-
-Testes unitários, de integração, de contratos e E2E, com verificações de tipos, lint, formatação e dependências nas rotinas de CI/CD.
-
-## Arquitetura e práticas de engenharia
-
-Nos projetos e estudos, procuro relacionar cada prática ao problema que ela ajuda a resolver:
-
-- **Limites de domínio e separação de responsabilidades:** Clean Architecture, organização por domínios e Repository Pattern para tornar regras de negócio e persistência mais compreensíveis e testáveis.
-- **Contratos explícitos:** REST, OpenAPI, GraphQL e GraphQL Codegen para alinhar serviços e consumidores, com abordagens contract-first ou schema-first conforme o contexto.
-- **Integrações confiáveis:** mensageria e Transactional Outbox para explorar desacoplamento e consistência na publicação de eventos.
-- **Segurança:** autenticação, autorização e controle de acesso por papéis e permissões, acompanhados de validações automatizadas.
-- **Operação e evolução:** observabilidade, testes e automação de entrega, com decisões de arquitetura orientadas aos requisitos de resiliência, escala e disponibilidade.
+| Ação | Chave | Resultado |
+| --- | --- | --- |
+| Tentar de novo | `abc` | A API recupera o pedido original. |
+| Pedir outro igual | `xyz` | A API cria um segundo pedido. |
 
 <details>
-<summary><strong>Exemplo conceitual de interação entre componentes</strong></summary>
+<summary><strong>E se a API cair entre salvar o pedido e avisar o barista?</strong></summary>
 
-O desenho abaixo ilustra uma combinação possível de APIs, processamento assíncrono e observabilidade. Não representa a arquitetura de um empregador, cliente ou projeto privado.
+Eu gravaria o pedido e um evento pendente na mesma transação. Com esse padrão, chamado **Transactional Outbox**, um processo separado pode publicar o evento mesmo que a API pare logo após a gravação.
 
 ```mermaid
 flowchart TD
-    C["Clientes e interfaces"] --> API["API / Backend"]
-    API --> D["Domínios e regras de negócio"]
-    D --> DB[("Persistência")]
-    D --> E["Eventos / Mensageria"]
-    E --> W["Workers / Consumidores"]
-
-    API -.-> O["Observabilidade"]
-    D -.-> O
-    W -.-> O
+    A["Celular"] -->|"Pedido com chave"| B["API"]
+    B -->|"Uma transação"| C[("Pedido + evento pendente")]
+    C --> D["Publicador"]
+    D --> E["Fila"]
+    E --> F["Painel do barista"]
 ```
 
-As setas pontilhadas representam logs, métricas e traces. O diagrama omite limites de implantação, mecanismos de publicação de eventos e detalhes de persistência dos consumidores.
+Se o evento chegar duas vezes, uma restrição de unicidade pelo identificador do pedido evita duplicar a comanda no painel.
+
+Como o aviso pode ficar na fila, eu mostraria “Pedido recebido” assim que a API confirmasse a gravação. O status “Em preparo” viria quando o barista começasse a fazer o café.
+
+*Este diagrama ilustra uma cafeteria fictícia.*
 
 </details>
 
-## Frontend como competência complementar
+## Do contrato à produção
 
-<p>
-  <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /></a>
-  <a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" /></a>
-  <a href="https://angular.dev/" title="Angular"><img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular" /></a>
-  <a href="https://vite.dev/" title="Vite"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" /></a>
-  <a href="https://mui.com/" title="Material UI"><img src="https://skillicons.dev/icons?i=materialui" width="48" height="48" alt="Material UI" /></a>
-</p>
+- **Contrato.** Se o aplicativo reutilizasse a chave `abc` para pedir um cappuccino, eu responderia com `409 Conflict` e manteria o expresso.
+- **Concorrência.** Eu enviaria duas requisições simultâneas com a mesma chave e verificaria se o banco registrou um único pedido para aquele cliente.
+- **Observabilidade.** Uma API rápida pode esconder uma fila parada. Eu mediria a idade do pedido mais antigo que ainda não apareceu no painel.
 
-**React · Next.js · Angular · Vite · Material UI**, com TypeScript.
+O **frontend** complementa meu trabalho em backend. Desenvolvi meu portfólio em português e inglês com **Next.js, React e TypeScript**.
 
-Já desenvolvi interfaces com componentes reutilizáveis, consumo de REST e GraphQL com Apollo Client, comunicação em tempo real e testes automatizados. Essa atuação também inclui responsividade, acessibilidade, internacionalização e PWA.
-
-## Outras tecnologias e estudos
+## Tecnologias por área
 
 <details>
-<summary><strong>Linguagens, frameworks, mobile e temas explorados</strong></summary>
-
-Meu repertório também inclui projetos pessoais, provas de conceito e estudos com as tecnologias abaixo. Elas complementam meu foco em backend e representam diferentes níveis de prática e aprofundamento.
+<summary><strong>Backend e dados</strong> · Kotlin, Java, TypeScript, PostgreSQL e Redis</summary>
 
 <p>
-  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /></a>
-  <a href="https://www.php.net/" title="PHP"><img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" /></a>
-  <a href="https://laravel.com/" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" /></a>
-  <a href="https://www.djangoproject.com/" title="Django"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" /></a>
-  <a href="https://flutter.dev/" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" /></a>
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" /></a>
+  <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js" /></a>
+  <a href="https://nestjs.com/" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs" width="40" height="40" alt="NestJS" /></a>
+  <a href="https://graphql.org/" title="GraphQL"><img src="https://skillicons.dev/icons?i=graphql" width="40" height="40" alt="GraphQL" /></a>
+  <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL" /></a>
+  <a href="https://redis.io/" title="Redis"><img src="https://skillicons.dev/icons?i=redis" width="40" height="40" alt="Redis" /></a>
+  <a href="https://www.prisma.io/" title="Prisma"><img src="https://skillicons.dev/icons?i=prisma" width="40" height="40" alt="Prisma" /></a>
+  <a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" /></a>
+  <a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" /></a>
 </p>
 
-- **Linguagens e frameworks:** Python, PHP, JavaScript, Laravel, Django REST Framework e .NET Core.
-- **Mobile e multiplataforma:** React Native, Expo, Flutter, Ionic e Android com Kotlin.
-- **Outros temas:** Firebase, visão computacional, detecção e reconhecimento facial.
+- **Serviços** com Spring Boot na JVM e com NestJS, Fastify ou Express em Node.js.
+- **Contratos de API** com OpenAPI para REST e geração de tipos com GraphQL Codegen para GraphQL.
+- **Modelagem e persistência** com PostgreSQL, MySQL, MongoDB e Prisma. Para cache, uso Redis.
+- **Arquitetura** orientada a domínios. Uso princípios de Clean Architecture e o padrão Repository para separar regras de negócio e persistência.
 
 </details>
 
----
+<details>
+<summary><strong>Mensageria e tempo real</strong> · Kafka, RabbitMQ, Amazon SQS e SNS</summary>
 
-Valorizo contratos claros, código sustentável, feedback rápido e sistemas simples de operar. As decisões de arquitetura partem do problema, dos requisitos e dos custos de manter a solução.
+<p>
+  <a href="https://kafka.apache.org/" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" width="40" height="40" alt="Apache Kafka" /></a>
+  <a href="https://www.rabbitmq.com/" title="RabbitMQ"><img src="https://skillicons.dev/icons?i=rabbitmq" width="40" height="40" alt="RabbitMQ" /></a>
+</p>
+
+Uso filas e eventos para integrar serviços. Para atualizar interfaces em tempo real, trabalho com WebSockets e Socket.IO.
+
+</details>
+
+<details>
+<summary><strong>Cloud, entrega e observabilidade</strong> · AWS, Kubernetes e Datadog</summary>
+
+<p>
+  <a href="https://cloud.google.com/" title="Google Cloud"><img src="https://skillicons.dev/icons?i=gcp" width="40" height="40" alt="Google Cloud" /></a>
+  <a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" /></a>
+  <a href="https://www.kernel.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" /></a>
+  <a href="https://www.jenkins.io/" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins" width="40" height="40" alt="Jenkins" /></a>
+  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="40" height="40" alt="GitHub Actions" /></a>
+</p>
+
+- **Infraestrutura** na AWS e no Google Cloud, com Linux, Docker e Kubernetes.
+- **CI/CD** com Jenkins, GitHub Actions, CircleCI e AWS CodePipeline.
+- **Logs, métricas e traces** com Datadog, Grafana, Elastic Observability e OpenTelemetry.
+
+</details>
+
+<details>
+<summary><strong>Testes e interfaces</strong> · JUnit, Playwright, React e Angular</summary>
+
+<p>
+  <a href="https://jestjs.io/" title="Jest"><img src="https://skillicons.dev/icons?i=jest" width="40" height="40" alt="Jest" /></a>
+  <a href="https://vitest.dev/" title="Vitest"><img src="https://skillicons.dev/icons?i=vitest" width="40" height="40" alt="Vitest" /></a>
+  <a href="https://playwright.dev/" title="Playwright"><img src="https://raw.githubusercontent.com/microsoft/playwright/main/packages/web/src/assets/playwright-logo.svg" width="40" height="40" alt="Playwright" /></a>
+</p>
+
+Escrevo testes unitários, de integração, de contrato e de ponta a ponta. Entre as ferramentas que uso estão JUnit, Jest, Vitest, Testing Library e Playwright.
+
+<p>
+  <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" /></a>
+  <a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" /></a>
+  <a href="https://angular.dev/" title="Angular"><img src="https://skillicons.dev/icons?i=angular" width="40" height="40" alt="Angular" /></a>
+  <a href="https://vite.dev/" title="Vite"><img src="https://skillicons.dev/icons?i=vite" width="40" height="40" alt="Vite" /></a>
+  <a href="https://mui.com/" title="Material UI"><img src="https://skillicons.dev/icons?i=materialui" width="40" height="40" alt="Material UI" /></a>
+</p>
+
+Também uso Angular, Vite e Material UI em projetos de frontend. Trabalho com acessibilidade e internacionalização. Integro APIs REST e uso Apollo Client para GraphQL.
+
+</details>
+
+<details>
+<summary><strong>Outros projetos e estudos</strong> · Aplicações móveis, web e visão computacional</summary>
+
+<p>
+  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python" /></a>
+  <a href="https://www.php.net/" title="PHP"><img src="https://skillicons.dev/icons?i=php" width="40" height="40" alt="PHP" /></a>
+  <a href="https://laravel.com/" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel" width="40" height="40" alt="Laravel" /></a>
+  <a href="https://www.djangoproject.com/" title="Django"><img src="https://skillicons.dev/icons?i=django" width="40" height="40" alt="Django" /></a>
+  <a href="https://flutter.dev/" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter" width="40" height="40" alt="Flutter" /></a>
+</p>
+
+- **Aplicações móveis** com React Native, Expo, Flutter, Ionic e Android com Kotlin.
+- **Desenvolvimento web** com Python, PHP, JavaScript, Laravel, Django REST Framework, .NET Core e Firebase.
+- **Visão computacional** com foco em detecção e reconhecimento facial.
+
+</details>
